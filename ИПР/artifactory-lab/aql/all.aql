@@ -1,0 +1,1 @@
+items.find({"repo": "myapp-local", "name": {"$match": "myapp*"}})
